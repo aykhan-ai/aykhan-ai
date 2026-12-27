@@ -6,7 +6,7 @@ Bakıda yaşayan süni intellekt mühəndisiyəm. Azərbaycan dili üçün AI m�
 
 **[HuqSi API](https://api.huqsi.az)** · Azərbaycan qanunvericiliyi REST API və MCP server kimi
 - Qanunları mənasına görə axtarır, maddənin qüvvədə olan mətnini və onu dəyişən aktları göstərir
-- Claude.ai-a OAuth 2.1 ilə qoşulur (`https://api.huqsi.az/mcp`)
+- Claude və ChatGPT-yə OAuth 2.1 ilə qoşulur (`https://api.huqsi.az/mcp`)
 
 **[e-Katib](https://ekatib.huqsi.az)** · hüquqşünaslar üçün AI iş mühiti
 - Sənəd hazırlama, müqavilə təhlili, hüquqi araşdırma və anonimləşdirmə
